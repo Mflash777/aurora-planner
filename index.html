@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Planner 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071421"/><stop offset="1" stop-color="#0c2b2a"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3dff9a" stop-opacity="0"/><stop offset=".75" stop-color="#3dff9a" stop-opacity=".75"/><stop offset="1" stop-color="#b6ffd8" stop-opacity="0"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5cff" stop-opacity="0"/><stop offset=".8" stop-color="#6d6bd8" stop-opacity=".45"/><stop offset="1" stop-color="#7b5cff" stop-opacity="0"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#night)"/>
+  <g id="stars" fill="#fff"></g>
+  <g filter="url(#soft)" class="aurora">
+    <path fill="url(#glow)" d="M180 40 C360 260 560 120 700 300 C820 440 960 420 1080 520 C900 560 700 500 560 420 C420 340 240 320 180 40Z"/>
+    <path fill="url(#glow)" d="M520 0 C640 190 800 150 880 330 C920 420 900 470 860 500 C760 380 620 340 520 0Z"/>
+    <path fill="url(#violet)" d="M1060 0 C1200 220 1420 200 1600 360 L1600 520 C1380 420 1140 340 1060 0Z"/>
+  </g>
+  <path fill="#0b1c22" d="M0 700 L190 560 L300 620 L520 430 L600 500 L680 470 L900 660 L1100 590 L1280 680 L1600 560 L1600 900 L0 900Z"/>
+  <path fill="#9fd8c4" opacity=".22" d="M520 430 L600 500 L680 470 L760 540 L690 525 L640 560 L590 520 L520 545 L470 476Z"/>
+  <path fill="#05100f" d="M0 790 L320 690 L620 770 L1000 700 L1350 780 L1600 720 L1600 900 L0 900Z"/>
+</svg>
+<nav id="nav"></nav>
+<main id="view"></main>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
